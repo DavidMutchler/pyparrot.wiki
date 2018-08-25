@@ -9,13 +9,15 @@ This is a test of markdown.
 
 ## Topics:
 - Introductions to:
-    * The course as a _flipped classroom_.
-    * What is _software engineering_?
-    * What is _programming_?  A _programming language_?
+  * The course as a _flipped classroom_.
+more stuff lazy
+  * What is _software engineering_?
+    not lazy
+  * What is _programming_?  A _programming language_?
 - Introduction to _Python_ (our programming language):
-    * Arithmetic expressions, e.g., ```3.1 * (4 + 1.83)```.
-    * Strings, e.g. ```"May the Force be with you"```.
-    * _Names_, aka _variables_.
+  * Arithmetic expressions, e.g., ```3.1 * (4 + 1.83)```.
+  * Strings, e.g. ```"May the Force be with you"```.
+  * _Names_, aka _variables_.
     * Calling _functions_ defined in _modules_.
 - Tools for software development:
     * Eclipse, our _Integrated Development Environment (IDE)_.
